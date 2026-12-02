@@ -1,0 +1,18 @@
+# Credenziali e configurazione locale (NON caricare su GitHub!)
+.env
+*.key
+*.pem
+
+# Dati runtime e log
+jobs.json
+bot.log
+*.log
+screenshots/*.png
+
+# Python / Virtualenv / OS
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
